@@ -1,0 +1,25 @@
+{
+  "boardName": "Fruit Kingdom",
+  "tiles": [
+    { "index": 0,  "rewardType": "empty",       "rewardAmount": 0  },
+    { "index": 1,  "rewardType": "apple",        "rewardAmount": 5  },
+    { "index": 2,  "rewardType": "empty",        "rewardAmount": 0  },
+    { "index": 3,  "rewardType": "pear",         "rewardAmount": 3  },
+    { "index": 4,  "rewardType": "strawberry",   "rewardAmount": 8  },
+    { "index": 5,  "rewardType": "empty",        "rewardAmount": 0  },
+    { "index": 6,  "rewardType": "apple",        "rewardAmount": 10 },
+    { "index": 7,  "rewardType": "pear",         "rewardAmount": 4  },
+    { "index": 8,  "rewardType": "empty",        "rewardAmount": 0  },
+    { "index": 9,  "rewardType": "strawberry",   "rewardAmount": 10 },
+    { "index": 10, "rewardType": "apple",        "rewardAmount": 7  },
+    { "index": 11, "rewardType": "empty",        "rewardAmount": 0  },
+    { "index": 12, "rewardType": "pear",         "rewardAmount": 6  },
+    { "index": 13, "rewardType": "strawberry",   "rewardAmount": 5  },
+    { "index": 14, "rewardType": "empty",        "rewardAmount": 0  },
+    { "index": 15, "rewardType": "apple",        "rewardAmount": 10 },
+    { "index": 16, "rewardType": "pear",         "rewardAmount": 8  },
+    { "index": 17, "rewardType": "empty",        "rewardAmount": 0  },
+    { "index": 18, "rewardType": "strawberry",   "rewardAmount": 10 },
+    { "index": 19, "rewardType": "apple",        "rewardAmount": 3  }
+  ]
+}
