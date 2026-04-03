@@ -1,11 +1,11 @@
-# Unity Board Game
+# Board Game
 
 A 3D single-player board game built with Unity 6 and C# for the Joker Games case study. Players roll dice, move along an infinite looping board, and collect fruit items into their inventory.
 
 ---
 
 ### Gameplay
-> Add your gameplay video link here
+[![Board Game Gameplay](https://img.youtube.com/vi/oY1NnmgITvM/0.jpg)](https://www.youtube.com/watch?v=oY1NnmgITvM)
 
 ---
 
